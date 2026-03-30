@@ -19,7 +19,7 @@ Here are some ideas to get you started:
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=avinashpatel0610&label=Profile%20views&color=0e75b6&style=flat" alt="avinashpatel0610" /> </p>
 
-- 📫 How to reach me **avipatel11101@gmail.com**
+- 📫 How to reach me **avinashpatel12387@gmail.com**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
